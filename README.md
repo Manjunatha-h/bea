@@ -1,19 +1,4 @@
-# Enterprise IT Helpdesk & Asset Management System (ITSM)
 
-**A Course Project Work Report & Application Implementation**  
-**Course:** Building Enterprise Applications (BCS703B) — CCA Phase-1  
-**Department:** Information Science and Engineering  
-**Institution:** BMS Institute of Technology & Management (Autonomous Institution Under VTU), Yelahanka, Bengaluru - 560064  
-**Academic Year:** 2026-2027  
-
-### Project Team (Dept. of ISE)
-* **Pavan R Bhat** — `1BY23IS145`
-* **Pracheth Kashyap** — `1BY23IS152`
-* **Pranab Bhardwaj** — `1BY23IS154`
-* **Puneethgouda Patil** — `1BY23IS165`
-
-**Under the Guidance of:**  
-**Mrs. Poornima GJ**, Asst. Professor, Dept. of ISE, BMSIT&M
 
 ---
 
